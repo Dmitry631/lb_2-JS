@@ -1,5 +1,25 @@
 {
-  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "schematics": {
+    "@schematics/angular:component": {
+      "inlineTemplate": false,
+      "inlineStyle": false,
+      "skipTests": false,
+      "style": "css",
+      "changeDetection": "Default"
+    },
+    "@schematics/angular:class": {
+      "skipTests": false
+    },
+    "@schematics/angular:directive": {
+      "skipTests": false
+    },
+    "@schematics/angular:pipe": {
+      "skipTests": false
+    },
+    "@schematics/angular:service": {
+      "skipTests": false
+    }
+  },
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
